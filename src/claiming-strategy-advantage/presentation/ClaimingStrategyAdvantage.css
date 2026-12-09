@@ -1,56 +1,3 @@
-.advantage-app {
-  min-height: 100vh;
-  background: #f3f6f7;
-  color: #172a35;
-}
-
-.advantage-app__header {
-  width: min(100% - 2rem, 100rem);
-  margin: 0 auto;
-  padding: 1.5rem 0 0.75rem;
-}
-
-.advantage-app__header h1 {
-  margin: 0;
-  color: #15384a;
-  font-size: clamp(1.75rem, 3vw, 2.25rem);
-}
-
-.advantage-app__header p {
-  margin: 0.4rem 0 0;
-  color: #526873;
-}
-
-.advantage-app__navigation {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  padding: 0.75rem 1rem;
-  border-radius: 0.65rem;
-  background: #15384a;
-}
-
-.advantage-app__navigation button {
-  min-height: 2.75rem;
-  padding: 0.65rem 1rem;
-  border: 1px solid #8da7b4;
-  border-radius: 0.45rem;
-  background: transparent;
-  color: #fff;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.advantage-app__navigation button[aria-current='page'] {
-  border-color: #fff;
-  background: #fff;
-  color: #15384a;
-}
-
-.advantage-app__navigation button:focus-visible,
-.advantage-inputs button:focus-visible,
-.advantage-inputs input:focus-visible,
 .advantage-settings button:focus-visible,
 .advantage-settings input:focus-visible,
 .advantage-settings select:focus-visible,
@@ -59,60 +6,12 @@
   outline-offset: 3px;
 }
 
-.advantage-app__content {
-  min-width: 0;
-}
-
-.advantage-app__layout {
-  display: grid;
-  grid-template-columns: minmax(17rem, 3fr) minmax(0, 7fr);
-  align-items: start;
-  gap: clamp(1rem, 2vw, 2rem);
-  width: min(100% - 2rem, 100rem);
-  margin: 0 auto;
-  padding: 1rem 0 2rem;
-}
-
-.advantage-app__analysis {
-  display: grid;
-  min-width: 0;
-  gap: 1rem;
-}
-
 .advantage-page {
   display: grid;
   gap: 1.5rem;
 }
 
-.advantage-page__heading {
-  max-width: 54rem;
-}
-
-.advantage-page__heading h2 {
-  margin: 0.25rem 0 0.75rem;
-  color: #15384a;
-  font-size: clamp(2rem, 4vw, 3rem);
-  line-height: 1.1;
-}
-
-.advantage-page__heading > p:last-child {
-  margin: 0;
-  color: #415762;
-  font-size: 1.1rem;
-  line-height: 1.6;
-}
-
-.advantage-page__eyebrow {
-  margin: 0;
-  color: #356c78;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .advantage-settings,
-.advantage-inputs,
 .advantage-errors,
 .advantage-results {
   padding: clamp(1rem, 3vw, 1.5rem);
@@ -120,16 +19,6 @@
   border-radius: 0.75rem;
   background: #fff;
   box-shadow: 0 0.25rem 1rem rgb(21 56 74 / 5%);
-}
-
-.advantage-inputs {
-  min-width: 0;
-}
-
-.advantage-inputs > h2 {
-  margin: 0 0 1rem;
-  color: #15384a;
-  font-size: 1.25rem;
 }
 
 .advantage-settings h3,
@@ -214,76 +103,6 @@
 .advantage-settings__hint {
   margin: 1rem 0 0;
   font-size: 0.95rem;
-}
-
-.advantage-inputs form {
-  display: grid;
-  gap: 1rem;
-}
-
-.advantage-inputs form h3 {
-  margin: 0;
-  color: #15384a;
-  font-size: 1.25rem;
-}
-
-.advantage-inputs form > div:first-of-type {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.5rem;
-}
-
-.advantage-inputs form > div:first-of-type > div {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(5.5rem, 7rem);
-  align-items: center;
-  gap: 0.65rem;
-}
-
-.advantage-inputs form > div:last-of-type {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.35rem;
-}
-
-.advantage-inputs form label {
-  color: #344f5b;
-  font-weight: 600;
-}
-
-.advantage-inputs form input {
-  box-sizing: border-box;
-  width: 100%;
-  min-height: 2.5rem;
-  padding: 0.4rem 0.65rem;
-  border: 1px solid #9aadb6;
-  border-radius: 0.4rem;
-  font: inherit;
-}
-
-.advantage-inputs form button {
-  width: fit-content;
-  min-height: 2.75rem;
-  padding: 0.65rem 1.25rem;
-  border: 0;
-  border-radius: 0.45rem;
-  background: #176454;
-  color: #fff;
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.advantage-inputs form button:hover {
-  background: #104c40;
-}
-
-.analysis-validation-errors {
-  padding: 1rem;
-  border: 1px solid #d7a09d;
-  border-radius: 0.5rem;
-  background: #fff9f8;
-  color: #762f2a;
 }
 
 .advantage-errors {
@@ -447,12 +266,6 @@
   color: #344f5b;
 }
 
-.retirement-benefit-table td.matrix-cell--row-maximum,
-.advantage-table td.matrix-cell--row-maximum {
-  background-color: #90ee90;
-  font-weight: bold;
-}
-
 .advantage-table td.advantage-break-even {
   outline: 2px dashed #5b3b82;
   outline-offset: -3px;
@@ -466,47 +279,4 @@
   .advantage-insights {
     grid-template-columns: 1fr;
   }
-
-  .advantage-app__navigation button {
-    flex: 1 1 12rem;
-  }
-}
-
-@media (max-width: 900px) {
-  .advantage-app__layout {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-.retirement-benefit-table-scroll {
-  width: 100%;
-  max-width: 100%;
-  overflow: auto;
-  border: 1px solid #d5e0e4;
-  border-radius: 0.5rem;
-}
-
-.retirement-benefit-table {
-  width: 100%;
-  min-width: 62rem;
-  border-collapse: collapse;
-  font-variant-numeric: tabular-nums;
-  text-align: right;
-}
-
-.retirement-benefit-table th,
-.retirement-benefit-table td {
-  padding: 0.75rem 1rem;
-  border: 1px solid #d5e0e4;
-  white-space: nowrap;
-}
-
-.retirement-benefit-table th {
-  background: #e4eef1;
-  color: #243f4c;
-  text-align: left;
-}
-
-.retirement-benefit-table td {
-  color: #243f4c;
 }

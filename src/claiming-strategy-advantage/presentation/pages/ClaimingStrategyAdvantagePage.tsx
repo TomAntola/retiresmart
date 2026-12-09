@@ -44,8 +44,8 @@ export function ClaimingStrategyAdvantagePage({
 
   return (
     <section className="advantage-page">
-      <header className="advantage-page__heading">
-        <p className="advantage-page__eyebrow">Retirement planning analysis</p>
+      <header className="analysis-page__heading">
+        <p className="analysis-page__eyebrow">Retirement planning analysis</p>
         <h2>Claiming Strategy Advantage</h2>
         <p>
           Compare cumulative retirement benefits at each projection age against
@@ -185,7 +185,7 @@ export function ClaimingStrategyAdvantagePage({
               </p>
             </article>
           </section>
-          <div className="advantage-explanation">
+          <div className="analysis-explanation">
             <h4>Understanding This Matrix</h4>
 
             <p>

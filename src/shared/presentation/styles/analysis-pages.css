@@ -1,0 +1,117 @@
+.analysis-page__heading {
+  max-width: 54rem;
+}
+
+.analysis-page__heading h2 {
+  margin: 0.25rem 0 0.75rem;
+  color: #15384a;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
+.analysis-page__heading > p:last-child {
+  margin: 0;
+  color: #415762;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.analysis-page__eyebrow {
+  margin: 0;
+  color: #356c78;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.analysis-inputs {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #d5e0e4;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 0.25rem 1rem rgb(21 56 74 / 5%);
+}
+
+.analysis-inputs > h2 {
+  margin: 0 0 1rem;
+  color: #15384a;
+  font-size: 1.25rem;
+}
+
+.analysis-inputs button:focus-visible,
+.analysis-inputs input:focus-visible {
+  outline: 3px solid #d78924;
+  outline-offset: 3px;
+}
+
+.analysis-inputs form {
+  display: grid;
+  gap: 1rem;
+}
+
+.analysis-inputs form h3 {
+  margin: 0;
+  color: #15384a;
+  font-size: 1.25rem;
+}
+
+.analysis-inputs form > div:first-of-type {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+.analysis-inputs form > div:first-of-type > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(5.5rem, 7rem);
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.analysis-inputs form > div:last-of-type {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.35rem;
+}
+
+.analysis-inputs form label {
+  color: #344f5b;
+  font-weight: 600;
+}
+
+.analysis-inputs form input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #9aadb6;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+.analysis-inputs form button {
+  width: fit-content;
+  min-height: 2.75rem;
+  padding: 0.65rem 1.25rem;
+  border: 0;
+  border-radius: 0.45rem;
+  background: #176454;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.analysis-inputs form button:hover {
+  background: #104c40;
+}
+
+.analysis-validation-errors {
+  padding: 1rem;
+  border: 1px solid #d7a09d;
+  border-radius: 0.5rem;
+  background: #fff9f8;
+  color: #762f2a;
+}

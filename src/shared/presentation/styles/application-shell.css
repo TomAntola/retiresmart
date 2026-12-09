@@ -1,0 +1,86 @@
+.advantage-app {
+  min-height: 100vh;
+  background: #f3f6f7;
+  color: #172a35;
+}
+
+.advantage-app__header {
+  width: min(100% - 2rem, 100rem);
+  margin: 0 auto;
+  padding: 1.5rem 0 0.75rem;
+}
+
+.advantage-app__header h1 {
+  margin: 0;
+  color: #15384a;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+}
+
+.advantage-app__header p {
+  margin: 0.4rem 0 0;
+  color: #526873;
+}
+
+.advantage-app__navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.65rem;
+  background: #15384a;
+}
+
+.advantage-app__navigation button {
+  min-height: 2.75rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid #8da7b4;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.advantage-app__navigation button[aria-current='page'] {
+  border-color: #fff;
+  background: #fff;
+  color: #15384a;
+}
+
+.advantage-app__navigation button:focus-visible {
+  outline: 3px solid #d78924;
+  outline-offset: 3px;
+}
+
+.advantage-app__content {
+  min-width: 0;
+}
+
+.advantage-app__layout {
+  display: grid;
+  grid-template-columns: minmax(17rem, 3fr) minmax(0, 7fr);
+  align-items: start;
+  gap: clamp(1rem, 2vw, 2rem);
+  width: min(100% - 2rem, 100rem);
+  margin: 0 auto;
+  padding: 1rem 0 2rem;
+}
+
+.advantage-app__analysis {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+}
+
+@media (max-width: 700px) {
+  .advantage-app__navigation button {
+    flex: 1 1 12rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .advantage-app__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,5 @@
+.retirement-benefit-table td.matrix-cell--row-maximum,
+.advantage-table td.matrix-cell--row-maximum {
+  background-color: #90ee90;
+  font-weight: bold;
+}

@@ -9,7 +9,11 @@ import {
 } from './retirement-analysis-matrix/domain/rules/BenefitRules';
 import { RetirementBenefitMatrixPage } from './retirement-analysis-matrix/presentation/pages/RetirementBenefitMatrixPage';
 import { ClaimingStrategyAdvantagePage } from './claiming-strategy-advantage/presentation/pages/ClaimingStrategyAdvantagePage';
+import './shared/presentation/styles/application-shell.css';
+import './shared/presentation/styles/analysis-pages.css';
+import './shared/presentation/styles/analysis-tables.css';
 import './claiming-strategy-advantage/presentation/ClaimingStrategyAdvantage.css';
+import './retirement-analysis-matrix/presentation/RetirementBenefitMatrix.css';
 
 function App() {
   const [benefitAmounts, setBenefitAmounts] = useState<Record<number, string>>(
@@ -55,7 +59,7 @@ function App() {
 
       <div className="advantage-app__layout">
         <section
-          className="advantage-inputs"
+          className="analysis-inputs"
           aria-labelledby="shared-retirement-inputs-heading"
         >
           <h2 id="shared-retirement-inputs-heading">

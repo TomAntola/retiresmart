@@ -22,7 +22,7 @@ export function RetirementBenefitMatrixTable({
     <>
       <h3>Retirement Benefit Matrix</h3>
 
-      <div className="advantage-explanation">
+      <div className="analysis-explanation">
         <h4>Understanding This Matrix</h4>
 
         <p>
@@ -36,9 +36,9 @@ export function RetirementBenefitMatrixTable({
         </p>
 
         <p>
-          <strong>Cell Values:</strong> Each value shows the total cumulative Social
-          Security benefits collected by the projection age and claiming strategy
-          shown.
+          <strong>Cell Values:</strong> Each value shows the total cumulative
+          Social Security benefits collected by the projection age and claiming
+          strategy shown.
         </p>
 
         <p>
@@ -48,10 +48,11 @@ export function RetirementBenefitMatrixTable({
         </p>
 
         <p>
-          <strong>How to read the matrix:</strong> Earlier claiming ages generally
-          produce higher cumulative benefits at younger ages because payments start
-          sooner. Delayed claiming ages may eventually overtake earlier strategies as
-          larger monthly benefit amounts accumulate over time.
+          <strong>How to read the matrix:</strong> Earlier claiming ages
+          generally produce higher cumulative benefits at younger ages because
+          payments start sooner. Delayed claiming ages may eventually overtake
+          earlier strategies as larger monthly benefit amounts accumulate over
+          time.
         </p>
       </div>
 
@@ -65,19 +66,14 @@ export function RetirementBenefitMatrixTable({
           <thead>
             <tr>
               <th>Projection</th>
-              <th
-                colSpan={projections.length}
-                style={{ textAlign: 'center' }}
-              >
+              <th colSpan={projections.length} style={{ textAlign: 'center' }}>
                 Claiming Age
               </th>
             </tr>
             <tr>
               <th>Age</th>
               {projections.map((projection) => (
-                <th key={projection.claimingAge}>
-                  {projection.claimingAge}
-                </th>
+                <th key={projection.claimingAge}>{projection.claimingAge}</th>
               ))}
             </tr>
           </thead>
@@ -94,7 +90,7 @@ export function RetirementBenefitMatrixTable({
 
               return (
                 <tr key={projectionAge}>
-                  <td style={{fontWeight: 'bold'}}>{projectionAge}</td>
+                  <td style={{ fontWeight: 'bold' }}>{projectionAge}</td>
 
                   {projections.map((projection, projectionIndex) => {
                     const value =
