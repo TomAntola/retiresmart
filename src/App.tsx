@@ -63,7 +63,7 @@ function App() {
           aria-labelledby="shared-retirement-inputs-heading"
         >
           <h2 id="shared-retirement-inputs-heading">
-            Shared retirement inputs
+            Shared Retirement Inputs
           </h2>
           <BenefitInputForm
             benefitAmounts={benefitAmounts}

@@ -1,11 +1,19 @@
 // @vitest-environment jsdom
 
-import { fireEvent, render, screen, within } from '@testing-library/react';
-import { describe, expect, it, vi } from 'vitest';
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  within,
+} from '@testing-library/react';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import type { GenerateRetirementBenefitMatrixRequest } from '../../../retirement-analysis-matrix/application/models/GenerateRetirementBenefitMatrixModels';
 import { CLAIMING_AGES } from '../../../retirement-analysis-matrix/domain/rules/BenefitRules';
 import { ClaimingStrategyAdvantagePage } from './ClaimingStrategyAdvantagePage';
+
+afterEach(cleanup);
 
 function createRequest(): GenerateRetirementBenefitMatrixRequest {
   return {
@@ -18,6 +26,20 @@ function createRequest(): GenerateRetirementBenefitMatrixRequest {
 }
 
 describe('ClaimingStrategyAdvantagePage', () => {
+  it('renders a page-specific empty-state card before analysis is generated', () => {
+    render(
+      <ClaimingStrategyAdvantagePage
+        request={null}
+        baselineClaimingAge={62}
+        advantageClaimingAges={CLAIMING_AGES}
+        onBaselineClaimingAgeChange={vi.fn()}
+        onAdvantageClaimingAgesChange={vi.fn()}
+      />,
+    );
+
+    expect(screen.getByRole('region', { name: 'Next steps' })).toBeTruthy();
+  });
+
   it('renders the shared request results and emits advantage control changes', () => {
     const onBaselineClaimingAgeChange = vi.fn();
     const onAdvantageClaimingAgesChange = vi.fn();
@@ -31,6 +53,11 @@ describe('ClaimingStrategyAdvantagePage', () => {
       />,
     );
 
+    expect(container.querySelector('.analysis-page')).not.toBeNull();
+    expect(container.querySelector('.analysis-results')).not.toBeNull();
+    expect(
+      container.querySelector('.analysis-results.advantage-results'),
+    ).not.toBeNull();
     expect(
       (screen.getByLabelText('Baseline claiming age') as HTMLSelectElement)
         .value,

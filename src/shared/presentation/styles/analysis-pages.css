@@ -1,3 +1,8 @@
+.analysis-page {
+  display: grid;
+  gap: 1.5rem;
+}
+
 .analysis-page__heading {
   max-width: 54rem;
 }
@@ -23,6 +28,20 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.analysis-results {
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #d5e0e4;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 0.25rem 1rem rgb(21 56 74 / 5%);
+}
+
+.analysis-results h3 {
+  margin: 0 0 1rem;
+  color: #15384a;
+  font-size: 1.25rem;
 }
 
 .analysis-inputs {

@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 
 import type { GenerateRetirementBenefitMatrixRequest } from '../../../retirement-analysis-matrix/application/models/GenerateRetirementBenefitMatrixModels';
 import { CLAIMING_AGES } from '../../../retirement-analysis-matrix/domain/rules/BenefitRules';
+import { AnalysisEmptyState } from '../../../shared/presentation/components/AnalysisEmptyState';
 import type { GenerateClaimingStrategyAdvantageMatrixRequest } from '../../application/models/GenerateClaimingStrategyAdvantageMatrixModels';
 import { generateClaimingStrategyAdvantageMatrix } from '../../application/services/GenerateClaimingStrategyAdvantageMatrix';
 import { ClaimingStrategyAdvantageMatrixTable } from '../components/ClaimingStrategyAdvantageMatrixTable';
@@ -43,7 +44,7 @@ export function ClaimingStrategyAdvantagePage({
   }, [request, baselineClaimingAge, advantageClaimingAges]);
 
   return (
-    <section className="advantage-page">
+    <section className="analysis-page">
       <header className="analysis-page__heading">
         <p className="analysis-page__eyebrow">Retirement planning analysis</p>
         <h2>Claiming Strategy Advantage</h2>
@@ -97,7 +98,7 @@ export function ClaimingStrategyAdvantagePage({
                       )
                     }
                   />
-                  Claim at age {claimingAge}
+                  {claimingAge}
                 </label>
               ))}
             </div>
@@ -128,7 +129,7 @@ export function ClaimingStrategyAdvantagePage({
 
       {response?.isSuccessful && (
         <section
-          className="advantage-results"
+          className="analysis-results advantage-results"
           aria-labelledby="advantage-results-heading"
         >
           <h3 id="advantage-results-heading">Benefit advantage by age</h3>
@@ -186,7 +187,7 @@ export function ClaimingStrategyAdvantagePage({
             </article>
           </section>
           <div className="analysis-explanation">
-            <h4>Understanding This Matrix</h4>
+            <h3>Understanding This Matrix</h3>
 
             <p>
               <strong>Negative values:</strong> Claiming earlier has produced
@@ -226,7 +227,7 @@ export function ClaimingStrategyAdvantagePage({
         </section>
       )}
       {!response && (
-        <p>Enter your retirement inputs above and select Calculate to begin.</p>
+        <AnalysisEmptyState message="Complete the Shared Retirement Inputs panel and click Calculate to generate claiming strategy analysis." />
       )}
     </section>
   );

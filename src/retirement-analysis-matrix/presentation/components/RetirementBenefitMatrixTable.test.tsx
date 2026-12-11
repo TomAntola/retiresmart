@@ -50,4 +50,27 @@ describe('RetirementBenefitMatrixTable', () => {
       'matrix-cell--row-maximum',
     );
   });
+
+  it('renders only the matrix table without page-level content', () => {
+    const matrix: RetirementBenefitMatrix = {
+      claimingAgeBenefits: {
+        62: {
+          claimingAge: 62,
+          cumulativeBenefitAmountByAge: {
+            70: 120,
+          },
+        },
+      },
+    };
+
+    const { container } = render(
+      <RetirementBenefitMatrixTable matrix={matrix} />,
+    );
+
+    expect(container.querySelector('table')).not.toBeNull();
+    expect(
+      screen.queryByRole('heading', { name: 'Retirement Benefit Matrix' }),
+    ).toBeNull();
+    expect(screen.queryByText('Understanding This Matrix')).toBeNull();
+  });
 });

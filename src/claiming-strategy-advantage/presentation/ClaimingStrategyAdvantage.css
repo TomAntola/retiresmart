@@ -6,14 +6,8 @@
   outline-offset: 3px;
 }
 
-.advantage-page {
-  display: grid;
-  gap: 1.5rem;
-}
-
 .advantage-settings,
-.advantage-errors,
-.advantage-results {
+.advantage-errors {
   padding: clamp(1rem, 3vw, 1.5rem);
   border: 1px solid #d5e0e4;
   border-radius: 0.75rem;
@@ -22,7 +16,6 @@
 }
 
 .advantage-settings h3,
-.advantage-results h3,
 .advantage-errors h3 {
   margin: 0 0 1rem;
   color: #15384a;
