@@ -75,9 +75,9 @@ describe('App', () => {
       (screen.getByLabelText('Baseline claiming age') as HTMLSelectElement)
         .value,
     ).toBe('67');
-    expect(
-      (screen.getByLabelText('62') as HTMLInputElement).checked,
-    ).toBe(false);
+    expect((screen.getByLabelText('62') as HTMLInputElement).checked).toBe(
+      false,
+    );
     expect(container.querySelectorAll('form')).toHaveLength(1);
   });
 });
