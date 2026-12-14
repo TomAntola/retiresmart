@@ -88,7 +88,7 @@ describe('ClaimingStrategyAdvantagePage', () => {
     fireEvent.change(screen.getByLabelText('Baseline claiming age'), {
       target: { value: '67' },
     });
-    fireEvent.click(screen.getByLabelText('Claim at age 62'));
+    fireEvent.click(screen.getByLabelText('62'));
 
     expect(onBaselineClaimingAgeChange).toHaveBeenCalledWith(67);
     expect(onAdvantageClaimingAgesChange).toHaveBeenCalledWith(

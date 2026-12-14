@@ -71,7 +71,7 @@
 
 .advantage-settings__age-options {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(1rem, 1fr));
   gap: 0.5rem;
 }
 

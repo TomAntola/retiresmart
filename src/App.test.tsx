@@ -51,7 +51,7 @@ describe('App', () => {
     fireEvent.change(screen.getByLabelText('Baseline claiming age'), {
       target: { value: '67' },
     });
-    fireEvent.click(screen.getByLabelText('Claim at age 62'));
+    fireEvent.click(screen.getByLabelText('62'));
 
     fireEvent.click(
       screen.getByRole('button', { name: 'Retirement benefit matrix' }),
@@ -76,7 +76,7 @@ describe('App', () => {
         .value,
     ).toBe('67');
     expect(
-      (screen.getByLabelText('Claim at age 62') as HTMLInputElement).checked,
+      (screen.getByLabelText('62') as HTMLInputElement).checked,
     ).toBe(false);
     expect(container.querySelectorAll('form')).toHaveLength(1);
   });
